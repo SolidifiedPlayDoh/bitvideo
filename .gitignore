@@ -1,0 +1,6 @@
+# Only the public viewer bundle is tracked (see exceptions below).
+*
+
+!decoder.py
+!README.md
+!.gitignore
